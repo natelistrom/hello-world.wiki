@@ -1,1 +1,1 @@
-Welcome to the hello-world wiki!
+Apparently, you can't not have a page named "home." Which is frustrating.
